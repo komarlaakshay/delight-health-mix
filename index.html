@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Delight Health Mix brings together traditional grains and modern nutrition in a wholesome homemade-style health mix.">
+  <title>Delight Health Mix - Pure Nutrition Everyday</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            oatmeal: "#E8E2D5",
+            "earthy-brown": "#5C473C",
+            "wheat-gold": "#C5934E",
+            "leaf-green": "#4C9A2A",
+            whatsapp: "#25D366",
+            primary: "#5C473C"
+          },
+          fontFamily: {
+            display: ["Inter", "sans-serif"]
+          },
+          borderRadius: {
+            DEFAULT: "0.25rem",
+            lg: "0.5rem",
+            xl: "0.75rem",
+            "2xl": "1.5rem",
+            full: "9999px"
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      font-family: "Inter", sans-serif;
+      background-color: #E8E2D5;
+      color: #5C473C;
+    }
+
+    .bg-pattern {
+      background-image: radial-gradient(#5C473C 0.5px, transparent 0.5px);
+      background-size: 24px 24px;
+      background-color: #E8E2D5;
+    }
+
+    .grain-motif-overlay {
+      position: absolute;
+      opacity: 0.04;
+      pointer-events: none;
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120' viewBox='0 0 100 100'><path fill='%235C473C' d='M50 10c-5 0-10 10-10 20s5 20 10 20 10-10 10-20-5-20-10-20zm0 40c-5 0-10 10-10 20s5 20 10 20 10-10 10-20-5-20-10-20z'/><path fill='%235C473C' d='M30 30c-5 0-10 10-10 20s5 20 10 20 10-10 10-20-5-20-10-20zm40 0c-5 0-10-10-10 20s5 20 10 20 10-10 10-20-5-20-10-20z'/></svg>");
+      background-size: 300px 300px;
+      width: 100%;
+      height: 100%;
+      inset: 0;
+    }
+
+    .hero-gradient {
+      background: linear-gradient(180deg, #E8E2D5 0%, #DED6C7 100%);
+    }
+
+    .badge-dark {
+      background-color: #5C473C;
+      color: white;
+      border-radius: 9999px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      aspect-ratio: 1 / 1;
+    }
+
+    .logo-font {
+      font-weight: 900;
+      letter-spacing: -0.02em;
+    }
+
+    .video-play-glow {
+      box-shadow: 0 0 0 10px rgba(255, 255, 255, 0.18), 0 0 35px rgba(197, 147, 78, 0.5);
+    }
+  </style>
+</head>
+<body class="bg-oatmeal bg-pattern font-display text-earthy-brown">
+  <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+    <header class="sticky top-0 z-50 border-b border-earthy-brown/10 bg-oatmeal/95 backdrop-blur-md">
+      <div class="mx-auto flex h-20 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center">
+          <img alt="Delight Health Mix logo" class="h-16 w-auto max-w-[280px]" src="./assets/delight-health-mix-logo.png">
+        </div>
+
+        <nav class="hidden items-center gap-8 md:flex">
+          <a class="text-sm font-bold transition-colors hover:text-wheat-gold" href="#benefits">Benefits</a>
+          <a class="text-sm font-bold transition-colors hover:text-wheat-gold" href="#ingredients">Ingredients</a>
+          <a class="text-sm font-bold transition-colors hover:text-wheat-gold" href="#preparation">Preparation</a>
+          <a class="flex items-center gap-2 rounded-full bg-whatsapp px-6 py-2.5 text-sm font-bold text-white shadow-md transition-all hover:opacity-90" href="https://wa.me/917483962674">
+            <span class="material-symbols-outlined text-lg">chat</span>
+            Order Now
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero-gradient relative overflow-hidden pb-20 pt-12 lg:pb-32 lg:pt-20">
+      <div class="grain-motif-overlay"></div>
+      <div class="relative z-10 mx-auto flex max-w-7xl flex-col items-center gap-12 px-4 sm:px-6 lg:flex-row lg:px-8">
+        <div class="flex-1 text-center lg:text-left">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-earthy-brown bg-earthy-brown px-4 py-1.5 text-[10px] font-bold uppercase tracking-widest text-white">
+            <span class="material-symbols-outlined text-xs">verified</span>
+            All Natural Ingredients
+          </div>
+
+          <h1 class="mb-6 text-4xl font-black leading-tight text-earthy-brown md:text-6xl">
+            Authentic Nutrition for <span class="text-wheat-gold">Your Family.</span>
+          </h1>
+          <p class="mx-auto mb-8 max-w-xl text-lg font-medium leading-relaxed text-earthy-brown/80 lg:mx-0">
+            Experience the heritage of Indian millets with 0% additives. 100% natural, no added sugar, and FSSAI certified for pure daily wellness.
+          </p>
+
+          <div class="mb-10 flex flex-col items-center justify-center gap-6 sm:flex-row lg:justify-start">
+            <a class="w-full rounded-xl bg-earthy-brown px-8 py-4 text-lg font-bold text-white shadow-lg transition-all hover:-translate-y-1 hover:shadow-xl sm:w-auto" href="https://wa.me/917483962674">
+              Get Started
+            </a>
+
+            <div class="flex items-center gap-4">
+              <div class="flex -space-x-3">
+                <div class="badge-dark z-20 h-14 w-14 border-4 border-oatmeal text-[10px] shadow-lg">
+                  <span class="font-black">0%</span>
+                  <span class="origin-top scale-75">Additives</span>
+                </div>
+                <div class="badge-dark z-10 h-14 w-14 border-4 border-oatmeal text-[10px] shadow-lg">
+                  <span class="material-symbols-outlined text-sm">block</span>
+                  <span class="origin-top scale-75">No Sugar</span>
+                </div>
+              </div>
+              <span class="text-sm font-bold italic text-earthy-brown/70">FSSAI Certified Quality</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-3 gap-4 border-t border-earthy-brown/10 pt-8">
+            <div class="text-center lg:text-left">
+              <p class="font-black text-earthy-brown">100% Pure</p>
+              <p class="text-[10px] font-bold uppercase tracking-tighter text-earthy-brown/50">Grain Mix</p>
+            </div>
+            <div class="text-center lg:text-left">
+              <p class="font-black text-earthy-brown">Traditional</p>
+              <p class="text-[10px] font-bold uppercase tracking-tighter text-earthy-brown/50">Indian Recipe</p>
+            </div>
+            <div class="text-center lg:text-left">
+              <p class="font-black text-earthy-brown">Homemade</p>
+              <p class="text-[10px] font-bold uppercase tracking-tighter text-earthy-brown/50">Care &amp; Love</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="w-full max-w-xl flex-1">
+          <div class="relative overflow-hidden rounded-2xl border-8 border-white shadow-2xl">
+            <img alt="Delight Health Mix Packaging" class="h-auto w-full object-cover" src="./assets/delight-health-mix-pack.png">
+            <div class="absolute inset-0 bg-gradient-to-t from-earthy-brown/20 to-transparent"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-white/40 py-24" id="benefits">
+      <div class="mx-auto mb-16 max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+        <h2 class="mb-4 text-3xl font-black text-earthy-brown md:text-4xl">Wholesome Wellness in Every Sip</h2>
+        <p class="mx-auto max-w-2xl font-medium text-earthy-brown/70">Traditional nutritional wisdom refined for your modern lifestyle. Pure, potent, and powerful.</p>
+      </div>
+
+      <div class="mx-auto grid max-w-7xl grid-cols-1 gap-8 px-4 sm:px-6 md:grid-cols-2 lg:grid-cols-3 lg:px-8">
+        <div class="group flex flex-col items-center rounded-3xl border border-earthy-brown/10 bg-oatmeal p-8 text-center transition-all hover:shadow-xl">
+          <div class="badge-dark mb-6 h-16 w-16 transition-colors group-hover:bg-wheat-gold">
+            <span class="material-symbols-outlined text-2xl">monitoring</span>
+          </div>
+          <h3 class="mb-2 text-xl font-black">Diabetic Friendly</h3>
+          <p class="text-sm font-medium leading-relaxed text-earthy-brown/70">Low glycemic index ingredients help maintain stable blood sugar levels naturally.</p>
+        </div>
+        <div class="group flex flex-col items-center rounded-3xl border border-earthy-brown/10 bg-oatmeal p-8 text-center transition-all hover:shadow-xl">
+          <div class="badge-dark mb-6 h-16 w-16 transition-colors group-hover:bg-wheat-gold">
+            <span class="material-symbols-outlined text-2xl">favorite</span>
+          </div>
+          <h3 class="mb-2 text-xl font-black">Heart Health</h3>
+          <p class="text-sm font-medium leading-relaxed text-earthy-brown/70">Rich in magnesium and dietary fiber from ancient grains to support cardiovascular wellness.</p>
+        </div>
+        <div class="group flex flex-col items-center rounded-3xl border border-earthy-brown/10 bg-oatmeal p-8 text-center transition-all hover:shadow-xl">
+          <div class="badge-dark mb-6 h-16 w-16 transition-colors group-hover:bg-wheat-gold">
+            <span class="material-symbols-outlined text-2xl">weight</span>
+          </div>
+          <h3 class="mb-2 text-xl font-black">Weight Management</h3>
+          <p class="text-sm font-medium leading-relaxed text-earthy-brown/70">High fiber content keeps you satiated for longer, reducing mid-day snack cravings.</p>
+        </div>
+        <div class="group flex flex-col items-center rounded-3xl border border-earthy-brown/10 bg-oatmeal p-8 text-center transition-all hover:shadow-xl">
+          <div class="badge-dark mb-6 h-16 w-16 transition-colors group-hover:bg-wheat-gold">
+            <span class="material-symbols-outlined text-2xl">bolt</span>
+          </div>
+          <h3 class="mb-2 text-xl font-black">Sustained Energy</h3>
+          <p class="text-sm font-medium leading-relaxed text-earthy-brown/70">Complex carbohydrates provide a steady release of energy throughout your busy morning.</p>
+        </div>
+        <div class="group flex flex-col items-center rounded-3xl border border-earthy-brown/10 bg-oatmeal p-8 text-center transition-all hover:shadow-xl">
+          <div class="badge-dark mb-6 h-16 w-16 transition-colors group-hover:bg-wheat-gold">
+            <span class="material-symbols-outlined text-2xl">spa</span>
+          </div>
+          <h3 class="mb-2 text-xl font-black">BP Management</h3>
+          <p class="text-sm font-medium leading-relaxed text-earthy-brown/70">Specific millet varieties that assist in regulating blood pressure levels through pure nutrition.</p>
+        </div>
+        <div class="group flex flex-col items-center rounded-3xl border border-earthy-brown/10 bg-oatmeal p-8 text-center transition-all hover:shadow-xl">
+          <div class="badge-dark mb-6 h-16 w-16 transition-colors group-hover:bg-wheat-gold">
+            <span class="material-symbols-outlined text-2xl">feed</span>
+          </div>
+          <h3 class="mb-2 text-xl font-black">Easy Digestion</h3>
+          <p class="text-sm font-medium leading-relaxed text-earthy-brown/70">Light on the stomach and promotes healthy gut flora with sprouted and roasted millets.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative overflow-hidden py-24" id="ingredients">
+      <div class="absolute inset-0 opacity-10 bg-pattern"></div>
+      <div class="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col items-center gap-16 lg:flex-row">
+          <div class="flex-1">
+            <h2 class="mb-6 text-3xl font-black text-earthy-brown md:text-4xl">Ancient Grains,<br>Modern Nutrition</h2>
+            <p class="mb-8 text-lg font-medium leading-relaxed text-earthy-brown/70">We believe in complete transparency. Our recipe is a tribute to heritage, no hidden preservatives, just pure grain goodness inspired by our ancestors.</p>
+
+            <div class="mb-8 grid grid-cols-2 gap-6">
+              <div class="flex items-center gap-3"><span class="material-symbols-outlined font-bold text-wheat-gold">check_circle</span><span class="text-sm font-black">White Ragi</span></div>
+              <div class="flex items-center gap-3"><span class="material-symbols-outlined font-bold text-wheat-gold">check_circle</span><span class="text-sm font-black">Wheat &amp; Barley</span></div>
+              <div class="flex items-center gap-3"><span class="material-symbols-outlined font-bold text-wheat-gold">check_circle</span><span class="text-sm font-black">Jawar and Black Rice</span></div>
+              <div class="flex items-center gap-3"><span class="material-symbols-outlined font-bold text-wheat-gold">check_circle</span><span class="text-sm font-black">Tapico Pearls</span></div>
+            </div>
+
+            <div class="group relative overflow-hidden rounded-3xl bg-earthy-brown p-8 text-white shadow-xl">
+              <div class="absolute -mr-12 -mt-12 h-24 w-24 rounded-full bg-white/5 transition-transform group-hover:scale-150 top-0 right-0"></div>
+              <div class="flex items-center gap-8">
+                <div>
+                  <p class="text-3xl font-black">10.50g</p>
+                  <p class="text-[10px] font-black uppercase tracking-[0.2em] text-oatmeal/60">Protein / 100g</p>
+                </div>
+                <div class="h-12 w-px bg-white/20"></div>
+                <div>
+                  <p class="text-3xl font-black text-wheat-gold">ZERO</p>
+                  <p class="text-[10px] font-black uppercase tracking-[0.2em] text-oatmeal/60">Added Sugar</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid flex-1 grid-cols-2 gap-4">
+            <img alt="Jawar" class="h-48 w-full rounded-2xl border-4 border-white object-cover shadow-md" src="./assets/jawer.webp">
+            <img alt="Black rice" class="mt-8 h-48 w-full rounded-2xl border-4 border-white object-cover shadow-md" src="./assets/blackrice.jpg">
+            <img alt="White ragi" class="-mt-8 h-48 w-full rounded-2xl border-4 border-white object-cover shadow-md" src="./assets/whiteragi.jpg">
+            <img alt="Wheat and Barley" class="h-48 w-full rounded-2xl border-4 border-white object-cover shadow-md" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCy5djIsfy1_umP-IZQJWFHjhtp2ijYF6xK6uFEfLApt16LpfVrNKaBd0OH6tUtuLWItAUX2BxhwH_vzhvy3QLvmZ8KXc1-kTij9DSJ7RWpVIFWcOZ_kxSjEbT0TeuznI90RrIcRo1_iQSLro0s7_1Ui26A-3ed_LvSyVkRDxRbLUKK-8tI8z7n6VsnGArCyPXzWmTQ8l4Wq1fTnms8kUPocFVktYLS2K9V6GvB3wF50nTQAFuM_fqE0btJKwi_QEk2Ua18ipFOHtn8">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-oatmeal/50 py-24" id="preparation">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mb-16 text-center">
+          <h2 class="mb-4 text-3xl font-black text-earthy-brown md:text-4xl">A Ritual of Health</h2>
+          <p class="font-medium italic text-earthy-brown/70">Traditional nutrition, ready in under 5 minutes.</p>
+        </div>
+
+        <div class="relative mb-20 grid grid-cols-1 gap-12 md:grid-cols-3">
+          <div class="absolute left-0 top-10 -z-0 hidden h-px w-full bg-earthy-brown/10 md:block"></div>
+          <div class="group relative z-10 text-center">
+            <div class="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full border-4 border-oatmeal bg-earthy-brown text-white shadow-lg transition-transform group-hover:scale-110"><span class="text-2xl font-black">1</span></div>
+            <h4 class="mb-3 text-xl font-black">Mix</h4>
+            <p class="mx-auto max-w-[200px] text-sm font-medium leading-relaxed text-earthy-brown/70">Take 2 spoons of health mix and mix it with water or milk without lumps.</p>
+          </div>
+          <div class="group relative z-10 text-center">
+            <div class="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full border-4 border-oatmeal bg-earthy-brown text-white shadow-lg transition-transform group-hover:scale-110"><span class="text-2xl font-black">2</span></div>
+            <h4 class="mb-3 text-xl font-black">Cook</h4>
+            <p class="mx-auto max-w-[200px] text-sm font-medium leading-relaxed text-earthy-brown/70">Cook on medium flame for 3 to 5 minutes until it reaches desired consistency.</p>
+          </div>
+          <div class="group relative z-10 text-center">
+            <div class="mx-auto mb-6 flex h-20 w-20 items-center justify-center rounded-full border-4 border-oatmeal bg-earthy-brown text-white shadow-lg transition-transform group-hover:scale-110"><span class="text-2xl font-black">3</span></div>
+            <h4 class="mb-3 text-xl font-black">Flavor</h4>
+            <p class="mx-auto max-w-[200px] text-sm font-medium leading-relaxed text-earthy-brown/70">Add jaggery for sweetness or buttermilk and salt for a savory taste.</p>
+          </div>
+        </div>
+
+        <a class="group relative mx-auto block max-w-4xl overflow-hidden rounded-3xl border-8 border-white bg-earthy-brown shadow-2xl" href="https://youtube.com/@delighthealthmix?si=YABsugrRjRL5MyNJ" aria-label="Open Delight Health Mix YouTube channel">
+          <img alt="Delight Health Mix YouTube preparation video preview" class="h-[400px] w-full object-cover transition-transform duration-700 group-hover:scale-105" src="./assets/youtube-placeholder.png">
+          <div class="pointer-events-none absolute inset-0 flex items-center justify-center">
+            <div class="video-play-glow flex h-24 w-24 items-center justify-center rounded-full border border-white/40 bg-white/85 text-earthy-brown transition-all duration-300 group-hover:scale-110 group-hover:bg-wheat-gold group-hover:text-white">
+              <span class="material-symbols-outlined text-5xl">play_arrow</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <section class="bg-white/40 py-24" id="faq">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="mx-auto max-w-4xl">
+          <div class="mb-10 text-center">
+            <h2 class="mb-4 text-3xl font-black text-earthy-brown md:text-4xl">Frequently Asked Questions</h2>
+            <p class="font-medium text-earthy-brown/70">Everything you need to know before making Delight Health Mix part of your daily routine.</p>
+          </div>
+
+          <div class="space-y-4">
+            <details class="group rounded-2xl border border-earthy-brown/10 bg-white/70 p-6 shadow-sm transition-all open:shadow-md">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-left text-lg font-black text-earthy-brown">
+                <span>Is Delight Health Mix suitable for children?</span>
+                <span class="material-symbols-outlined text-wheat-gold transition-transform group-open:rotate-45">add</span>
+              </summary>
+              <p class="pt-4 text-sm font-medium leading-relaxed text-earthy-brown/70">Absolutely! It is crafted with natural grains that provide the essential vitamins and minerals growing children need. It’s a much healthier alternative to sugary commercial cereals.</p>
+            </details>
+
+            <details class="group rounded-2xl border border-earthy-brown/10 bg-white/70 p-6 shadow-sm transition-all open:shadow-md">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-left text-lg font-black text-earthy-brown">
+                <span>How do I store the mix to keep it fresh?</span>
+                <span class="material-symbols-outlined text-wheat-gold transition-transform group-open:rotate-45">add</span>
+              </summary>
+              <p class="pt-4 text-sm font-medium leading-relaxed text-earthy-brown/70">Because we don't use artificial preservatives, we recommend storing the mix in an airtight container in a cool, dry place. For maximum freshness, use within 2–4 months of opening.</p>
+            </details>
+
+            <details class="group rounded-2xl border border-earthy-brown/10 bg-white/70 p-6 shadow-sm transition-all open:shadow-md">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-left text-lg font-black text-earthy-brown">
+                <span>Can I use it if I’m on a weight-loss journey?</span>
+                <span class="material-symbols-outlined text-wheat-gold transition-transform group-open:rotate-45">add</span>
+              </summary>
+              <p class="pt-4 text-sm font-medium leading-relaxed text-earthy-brown/70">Yes. Since it is high in complex carbohydrates and fiber, it provides sustained energy and prevents those mid-day hunger spikes that lead to unhealthy snacking.</p>
+            </details>
+
+            <details class="group rounded-2xl border border-earthy-brown/10 bg-white/70 p-6 shadow-sm transition-all open:shadow-md">
+              <summary class="flex cursor-pointer list-none items-center justify-between gap-4 text-left text-lg font-black text-earthy-brown">
+                <span>Is it 100% Vegetarian?</span>
+                <span class="material-symbols-outlined text-wheat-gold transition-transform group-open:rotate-45">add</span>
+              </summary>
+              <p class="pt-4 text-sm font-medium leading-relaxed text-earthy-brown/70">Yes, Delight Health Mix is 100% plant-based and vegetarian-friendly.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="relative overflow-hidden bg-earthy-brown py-24 text-oatmeal">
+      <div class="grain-motif-overlay absolute inset-0 opacity-10"></div>
+      <div class="relative z-10 mx-auto max-w-7xl px-4 text-center sm:px-6 lg:px-8">
+        <h2 class="mb-6 text-4xl font-black md:text-5xl">Experience Pure Nutrition Every Day.</h2>
+        <p class="mx-auto mb-10 max-w-2xl text-xl font-medium italic text-oatmeal/80">"Bringing back the food of our ancestors to your modern dinner table."</p>
+        <div class="flex flex-col items-center gap-6">
+          <a class="inline-flex items-center gap-3 rounded-2xl bg-whatsapp px-10 py-5 text-xl font-bold text-white shadow-xl transition-all hover:scale-105 hover:shadow-2xl" href="https://wa.me/917483962674">
+            <span class="material-symbols-outlined text-3xl">chat</span>
+            Order on WhatsApp
+          </a>
+          <p class="text-xs font-black uppercase tracking-[0.4em] text-wheat-gold">Direct from our family to yours</p>
+        </div>
+      </div>
+    </section>
+
+    <footer class="border-t border-earthy-brown/10 bg-oatmeal py-16">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col items-center justify-between gap-10 md:flex-row">
+          <div class="flex flex-col items-center md:items-start">
+            <div class="mb-4">
+              <img alt="Delight Health Mix logo" class="h-20 w-auto max-w-[320px]" src="./assets/delight-health-mix-logo.png">
+            </div>
+            <p class="text-center text-sm font-bold text-earthy-brown/70 md:text-left">Empowering lives with ancient nutritional heritage.<br>100% homemade style, FSSAI guaranteed.</p>
+          </div>
+
+          <div class="flex flex-col items-center md:items-end">
+            <div class="mb-4 flex items-center gap-3 rounded-xl border border-earthy-brown bg-earthy-brown px-6 py-3 text-white shadow-sm">
+              <span class="text-[10px] font-black uppercase tracking-widest opacity-60">FSSAI Lic.</span>
+              <span class="text-sm font-black">21225186000912</span>
+            </div>
+            <div class="flex items-center gap-2 text-wheat-gold">
+              <span class="material-symbols-outlined text-lg">spa</span>
+              <span class="text-xs font-black italic">Authentically sourced and consciously packaged</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-16 flex flex-col items-center justify-center gap-4 border-t border-earthy-brown/5 pt-8">
+          <p class="text-[10px] font-black uppercase tracking-widest text-earthy-brown/40">© 2024 Delight Health Mix. Crafted with care in India.</p>
+        </div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
